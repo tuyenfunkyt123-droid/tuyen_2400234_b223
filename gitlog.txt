@@ -1,0 +1,5 @@
+* a61f98a Revert "feat: sort top memory processes incorrectly for testing revert"
+* e8d2d34 feat: sort top memory processes incorrectly for testing revert
+* 643baeb chore: ignore generated reports, tmp directory, and log files
+* 77555f3 docs: add project overview, installation, and usage guide
+* 26dae06 feat: add system and resource report script

@@ -1,0 +1,3 @@
+user.name=Truong Dinh Tuyen
+user.email=tuyenfunkyt123@gmail.com
+init.defaultbranch=main

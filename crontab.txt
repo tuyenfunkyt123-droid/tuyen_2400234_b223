@@ -1,0 +1,1 @@
+30 7 * * 1-5 /home/test_truongdinhtuyen/thuchanh_2400234/sysreport/sysreport.sh /tmp/sysreport_daily.txt
